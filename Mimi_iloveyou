@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Letter</title>
+
+<!-- Cursive Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(#fce4ec,#f8bbd0);
+    font-family:'Playfair Display', serif;
+}
+
+.letter{
+    background:white;
+    padding:60px;
+    max-width:700px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.title{
+    font-family:'Great Vibes', cursive;
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.message{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.names{
+    margin-top:30px;
+    font-family:'Great Vibes', cursive;
+    font-size:35px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+
+<div class="title">My Love Letter</div>
+
+<div class="message">
+Hi baby 
+I know you are mad at me i know baby
+I don't blame you
+I know I've been doing stuff out of character  and it bothers you 
+I just love to joke with you and I feel extremely comfortable with you
+I know you don't like that and I try to stop but it sometimes just slips out and ofc it's not with the intention to hurt you in any way 
+I love you so much 
+I watched a video trying to learn how to code this for you
+I hope find it in your heart to forgive me 
+I know I can be different from you 
+But one thing is for sure 
+I love you deeply more than I've loved anyone ever
+I'm sorry baby 💙❤️‍🩹
+</div>
+
+<div class="names">
+From: dodi  
+<br>
+To: mimi
+</div>
+
+</div>
+
+<!-- YouTube Background Music -->
+<iframe width="0" height="0"
+src="https://youtu.be/CwGbMYLjIpQ?si=uCpg8v2pwhdQU2mb"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+</body>
+</html>
